@@ -1,0 +1,71 @@
+{
+  "name": "aluga-aqui",
+  "version": "1.0.0",
+  "description": "Plataforma profissional para aluguel de imóveis em Moçambique",
+  "main": "index.html",
+  "author": "Sergio Ferdinanda",
+  "license": "MIT",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 3000",
+    "serve": "python -m http.server 8080",
+    "preview": "python -m http.server 4000",
+    "build": "echo 'Build process not implemented yet - consider using Vite, Webpack, or Parcel'",
+    "test": "echo 'Tests not implemented yet - consider using Jest, Cypress, or Playwright'",
+    "lint": "echo 'Linting not implemented yet - consider using ESLint'",
+    "format": "echo 'Formatting not implemented yet - consider using Prettier'",
+    "deploy": "echo 'Deploy process not implemented yet - consider using Netlify, Vercel, or GitHub Pages'",
+    "clean": "rm -rf dist/ build/ .cache/",
+    "validate": "npm run lint && npm run test"
+  },
+  "keywords": [
+    "aluguel",
+    "imoveis",
+    "mocambique",
+    "maputo",
+    "arrendamento",
+    "fullstack",
+    "real-estate",
+    "property-rental",
+    "frontend",
+    "javascript",
+    "css3",
+    "html5"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sergioferdinanda/aluga-aqui.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sergioferdinanda/aluga-aqui/issues"
+  },
+  "homepage": "https://alugaaqui.co.mz",
+  "dependencies": {},
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "http-server": "^14.1.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "browserslist": [
+    "last 2 versions",
+    "> 1%",
+    "not dead",
+    "Chrome >= 60",
+    "Firefox >= 60",
+    "Safari >= 12",
+    "Edge >= 79"
+  ],
+  "files": [
+    "index.html",
+    "assets/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "config": {
+    "port": 8000,
+    "host": "localhost"
+  }
+}

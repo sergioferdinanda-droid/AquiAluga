@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-MZ">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teste AlugaAqui - Design Moderno</title>
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/utilities.css">
+</head>
+<body>
+  <div class="container py-8">
+    <h1 class="text-4xl font-bold text-center mb-8">Teste do Design Moderno AlugaAqui</h1>
+
+    <!-- Teste dos cartões com animação -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+      <div class="card card-glass animate-on-scroll">
+        <div class="card-body">
+          <h3 class="text-xl font-bold mb-4">Cartão com Glassmorphism</h3>
+          <p class="text-white/80">Este cartão demonstra o efeito glassmorphism moderno.</p>
+        </div>
+      </div>
+
+      <div class="card hover:shadow-2xl transition-all duration-300 animate-on-scroll">
+        <div class="card-body">
+          <h3 class="text-xl font-bold mb-4">Cartão com Hover</h3>
+          <p class="text-gray-600">Este cartão tem efeitos de hover suaves.</p>
+        </div>
+      </div>
+
+      <div class="card animate-on-scroll">
+        <div class="card-body">
+          <h3 class="text-xl font-bold mb-4">Cartão Simples</h3>
+          <p class="text-gray-600">Cartão básico com animação de scroll.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Teste dos botões -->
+    <div class="flex flex-wrap gap-4 justify-center mb-8">
+      <button class="btn btn-primary">Botão Primário</button>
+      <button class="btn btn-secondary">Botão Secundário</button>
+      <button class="btn btn-accent">Botão Accent</button>
+      <button class="btn btn-outline">Botão Outline</button>
+    </div>
+
+    <!-- Teste dos gradientes -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+      <div class="bg-gradient-primary p-6 rounded-lg text-white text-center">
+        <h3 class="text-xl font-bold">Gradiente Primário</h3>
+      </div>
+      <div class="bg-gradient-secondary p-6 rounded-lg text-white text-center">
+        <h3 class="text-xl font-bold">Gradiente Secundário</h3>
+      </div>
+      <div class="bg-gradient-accent p-6 rounded-lg text-white text-center">
+        <h3 class="text-xl font-bold">Gradiente Accent</h3>
+      </div>
+    </div>
+
+    <!-- Teste das utilidades -->
+    <div class="space-y-4">
+      <div class="text-center">
+        <h2 class="text-3xl font-bold text-primary mb-4">Sistema de Cores Moderno</h2>
+        <p class="text-lg text-gray-600">Paleta de cores vibrante e profissional</p>
+      </div>
+
+      <div class="bg-gray-100 p-6 rounded-lg">
+        <h3 class="text-xl font-semibold mb-4">Classes de Utilitários</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-sm">
+          <div class="bg-white p-3 rounded shadow-sm">
+            <code>.text-primary</code><br>
+            <span class="text-primary">Texto primário</span>
+          </div>
+          <div class="bg-white p-3 rounded shadow-sm">
+            <code>.text-secondary</code><br>
+            <span class="text-secondary">Texto secundário</span>
+          </div>
+          <div class="bg-white p-3 rounded shadow-sm">
+            <code>.text-accent</code><br>
+            <span class="text-accent">Texto accent</span>
+          </div>
+          <div class="bg-white p-3 rounded shadow-sm">
+            <code>.bg-gradient-primary</code><br>
+            <span class="bg-gradient-primary text-white px-2 py-1 rounded">Fundo</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
